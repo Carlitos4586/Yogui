@@ -1,0 +1,132 @@
+#  Módulo de Persistencia en PostgreSQL
+
+Este módulo proporciona una interfaz reutilizable para interactuar con bases de datos PostgreSQL. 
+Permite operaciones CRUD (Crear, Leer, Actualizar y Eliminar) y puede integrarse fácilmente con otros módulos del sistema.
+
+
+## Estructura del Proyecto
+
+```
+Persistence_Module/
+├── test.py                    # test
+├── .env                       # Archivo configuración para tests
+├── db_config.py               # Dataclass de configuración
+├── db_connection.py           # Configuración de conexión (Postgres)
+├── db_crud.py                 # Clase base CRUD
+├── db_factory.py              # Clase Factoria
+├── db_tables.sql              # Creación de tablas e inserción de datos de prueba
+├── utils/
+│   └── logger_config.py       # Configuración de logging
+└── requirements.txt           # Dependencias
+```
+
+## Instalación y Configuración
+
+### Prerrequisitos
+- Python 3.9+
+- Credenciales de una base de datos Postgres
+- Creación de tablas (archivo .sql en repositorio)
+
+### Configuración
+
+1. **Clonar el repositorio**
+```bash
+git clone <repository-url>
+cd Persistence_Module
+```
+
+2. **Instalar dependencias**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Configurar variables de entorno**
+```bash
+# Crear archivo .env
+cp .env .env
+
+# Editar .env con tus credenciales
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=postgres
+DB_USER=postgres
+DB_PASSWORD=12345
+TABLE_NAME=abogados
+```
+
+## Uso
+
+### Uso Programático
+
+```python
+from Persistence_Module.db_factory import CRUDFactory
+from Persistence_Module.db_config import DBConfig
+
+# se configura la conexión fines ilustrativos
+
+config = DBConfig(
+    host="localhost",
+    port=5432,
+    database="postgres",
+    user="postgres",
+    password="12345"
+)
+
+nombre_tabla = CRUDFactory.get_crud("nombre_tabla", config) #
+
+nombre_tabla.get_all() #Listar elementos
+
+nombre_tabla.get_by_id(id) #Buscar por identificador
+
+nombre_tabla.insert(data) #Insertar
+
+nombre_tabla.update(id, id_column, data) #Actualizar por identificador
+
+nombre_tabla.delete(id, id_columns) #Eliminar
+
+```
+
+
+## Configuración
+
+### Conexión base de datos
+
+| Variable | Descripción | Obligatoria |
+|----------|-------------|-------------|
+| `host` | Servidor donde reside la Base de Datos | ✅ |
+| `port` | Número de puerto para conexiones | ✅ |
+| `database` | Nombre de la Base de datos | ✅ |
+| `user` | Usuario| ✅ |
+| `password` | Contraseña  | ✅ |
+
+## Ejecutar Pruebas
+
+Utiliza los siguientes archivos para ejecutar los tests automatizados:
+
+- `ejecutar.bat` → Para Windows
+- `ejecutar.sh` → Para Linux/macOS
+
+Los scripts configuran el entorno virtual, instalan dependencias y ejecutan pruebas.
+
+## Logging
+
+El sistema genera logs en diferentes niveles:
+
+- **DEBUG**: Información detallada de filtrado y procesamiento
+- **INFO**: Resumen de operaciones completadas
+- **WARNING**: Casos especiales y advertencias
+- **ERROR**: Errores de procesamiento
+- **CRITICAL**: Errores críticos del sistema
+
+Los logs se guardan en `logs/` con rotación automática diaria.
+
+### Logs de Debug
+
+```bash
+# Ver logs detallados
+tail -f logs/debug.log
+
+# Ver errores
+tail -f logs/error.log
+```
+

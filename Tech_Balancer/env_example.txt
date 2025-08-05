@@ -1,0 +1,18 @@
+# Archivo de configuración de variables de entorno
+# Copiar este archivo como .env y ajustar los valores según tu configuración
+
+# Configuración de Base de Datos PostgreSQL
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=postgres
+DB_USER=postgres
+DB_PASSWORD=12345
+
+# Ruta del archivo de casos a procesar
+CASES_JSON_PATH=Tech_Balancer/cases.json
+
+# Notas importantes:
+# 1. Cambiar DB_PASSWORD por la contraseña que configuraste durante la instalación de PostgreSQL
+# 2. Si usas un puerto diferente, cambiar DB_PORT
+# 3. Si usas una base de datos diferente, cambiar DB_NAME
+# 4. El archivo .env debe estar en la raíz del proyecto (mismo nivel que Tech_Balancer/) 

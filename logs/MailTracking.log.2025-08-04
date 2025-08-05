@@ -1,0 +1,71 @@
+[2025-08-04 16:21:51] [INFO] [config] [config] Iniciando carga de configuración
+[2025-08-04 16:21:51] [WARNING] [config] [config] Archivo .env no encontrado, usando valores por defecto
+[2025-08-04 16:21:51] [INFO] [config] [config] Configuración cargada exitosamente
+[2025-08-04 16:21:51] [INFO] [config] [config] Base de datos: localhost:5432/postgres
+[2025-08-04 16:21:51] [INFO] [config] [config] Archivo de casos: C:\Users\juand\OneDrive\Documents\APIUX\TIGO---Registradur-a---iniciativa-4\Tech_Balancer\cases.json
+[2025-08-04 16:22:32] [INFO] [config] [config] Iniciando carga de configuración
+[2025-08-04 16:22:32] [WARNING] [config] [config] Archivo .env no encontrado, usando valores por defecto
+[2025-08-04 16:22:32] [INFO] [config] [config] Configuración cargada exitosamente
+[2025-08-04 16:22:32] [INFO] [config] [config] Base de datos: localhost:5432/postgres
+[2025-08-04 16:22:32] [INFO] [config] [config] Archivo de casos: C:\Users\juand\OneDrive\Documents\APIUX\TIGO---Registradur-a---iniciativa-4\Tech_Balancer\cases.json
+[2025-08-04 16:32:31] [INFO] [config] [config] Iniciando carga de configuración
+[2025-08-04 16:32:31] [WARNING] [config] [config] Archivo .env no encontrado, usando valores por defecto
+[2025-08-04 16:32:31] [INFO] [config] [config] Configuración cargada exitosamente
+[2025-08-04 16:32:31] [INFO] [config] [config] Base de datos: localhost:5432/postgres
+[2025-08-04 16:32:31] [INFO] [config] [config] Archivo de casos: C:\Users\juand\OneDrive\Documents\APIUX\TIGO---Registradur-a---iniciativa-4\Tech_Balancer\cases.json
+[2025-08-04 16:33:55] [INFO] [config] [config] Iniciando carga de configuración
+[2025-08-04 16:33:55] [WARNING] [config] [config] Archivo .env no encontrado, usando valores por defecto
+[2025-08-04 16:33:55] [INFO] [config] [config] Configuración cargada exitosamente
+[2025-08-04 16:33:55] [INFO] [config] [config] Base de datos: localhost:5432/postgres
+[2025-08-04 16:33:55] [INFO] [config] [config] Archivo de casos: C:\Users\juand\OneDrive\Documents\APIUX\TIGO---Registradur-a---iniciativa-4\Tech_Balancer\cases.json
+[2025-08-04 16:34:04] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:04] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:04] [INFO] [abogados] [get_active_lawyers] Se encontraron 3 abogados activos.
+[2025-08-04 16:34:04] [INFO] [abogados] [select_least_loaded_lawyer] Seleccionado abogado: Pedro Suarez (ID: A004) - Casos hoy: 1, Última asignación: 2025-08-04 08:21:51.443725, Carga: 10
+[2025-08-04 16:34:04] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:04] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:04] [INFO] [abogados] [update_lawyer_load] Abogado A004 actualizado correctamente.
+[2025-08-04 16:34:04] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:04] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:04] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:04] [INFO] [abogados] [assign_case_to_lawyer] Caso CASO1 asignado al abogado A004 correctamente.
+[2025-08-04 16:34:04] [INFO] [main] [main] Caso CASO1 asignado al abogado Pedro Suarez (ID: A004)
+[2025-08-04 16:34:15] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:15] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:15] [INFO] [abogados] [get_active_lawyers] Se encontraron 3 abogados activos.
+[2025-08-04 16:34:15] [INFO] [abogados] [select_least_loaded_lawyer] Seleccionado abogado: Juan Pérez (ID: A002) - Casos hoy: 1, Última asignación: 2025-08-04 10:21:51.443725, Carga: 45
+[2025-08-04 16:34:15] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:15] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:15] [INFO] [abogados] [update_lawyer_load] Abogado A002 actualizado correctamente.
+[2025-08-04 16:34:15] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:15] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:15] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:15] [INFO] [abogados] [assign_case_to_lawyer] Caso CASO2 asignado al abogado A002 correctamente.
+[2025-08-04 16:34:15] [INFO] [main] [main] Caso CASO2 asignado al abogado Juan Pérez (ID: A002)
+[2025-08-04 16:34:21] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:21] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:21] [INFO] [abogados] [get_active_lawyers] Se encontraron 3 abogados activos.
+[2025-08-04 16:34:21] [INFO] [abogados] [select_least_loaded_lawyer] Seleccionado abogado: María González (ID: A001) - Casos hoy: 2, Última asignación: 2025-08-04 12:21:51.443725, Carga: 60
+[2025-08-04 16:34:21] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:21] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:21] [INFO] [abogados] [update_lawyer_load] Abogado A001 actualizado correctamente.
+[2025-08-04 16:34:21] [INFO] [db] [db] Abriendo conexión a la base de datos: localhost:5432/postgres
+[2025-08-04 16:34:21] [INFO] [db] [db] Commit realizado exitosamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Cursor cerrado correctamente
+[2025-08-04 16:34:21] [INFO] [db] [db] Conexión cerrada correctamente
+[2025-08-04 16:34:21] [INFO] [abogados] [assign_case_to_lawyer] Caso CASO3 asignado al abogado A001 correctamente.
+[2025-08-04 16:34:21] [INFO] [main] [main] Caso CASO3 asignado al abogado María González (ID: A001)
